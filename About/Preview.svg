@@ -1,0 +1,85 @@
+<svg xmlns="http://w3.org" viewBox="0 0 640 360" width="640" height="360">
+	<defs>
+		<radialGradient id="previewGlow" cx="68%" cy="48%" r="72%">
+			<stop offset="0%" stop-color="#374e63" />
+			<stop offset="58%" stop-color="#1a2530" />
+			<stop offset="100%" stop-color="#0d1319" />
+		</radialGradient>
+		<radialGradient id="dishGrad" cx="50%" cy="50%" r="50%">
+			<stop offset="0%" stop-color="#d8eef9" />
+			<stop offset="72%" stop-color="#9cb4c7" />
+			<stop offset="100%" stop-color="#64798c" />
+		</radialGradient>
+		<radialGradient id="spotGlow" cx="50%" cy="50%" r="50%">
+			<stop offset="0%" stop-color="#ffffff" />
+			<stop offset="52%" stop-color="#e4f8ff" />
+			<stop offset="84%" stop-color="#7dd3fc" stop-opacity="0.82" />
+			<stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+		</radialGradient>
+		<clipPath id="frameClip">
+			<rect x="10" y="10" width="620" height="340" rx="12" />
+		</clipPath>
+	</defs>
+
+	<!-- Внутренний фон строго внутри скруглённой рамки (вокруг рамки прозрачно) -->
+	<rect x="8" y="8" width="624" height="344" rx="14" fill="url(#previewGlow)" />
+
+	<!-- Кронштейн с обрезкой по внутренней границе рамки, приходящий в тыльную точку (489, 148) на оси ручки -->
+	<g clip-path="url(#frameClip)">
+		<path d="M 632 4 L 558 76 L 489 148" fill="none" stroke="#5c6e7e" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M 632 4 L 558 76 L 489 148" fill="none" stroke="#8ea1b2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+		<circle cx="558" cy="76" r="11" fill="#9fb1c1" stroke="#2c3742" stroke-width="3.5" />
+	</g>
+
+	<!-- Операционная лампа (основанием в правый верхний угол, вид снизу-сбоку) -->
+	<g transform="translate(468, 174) rotate(30)">
+		<ellipse cx="0" cy="-14" rx="124" ry="90" fill="#637688" stroke="#202a34" stroke-width="5" />
+		<ellipse cx="0" cy="0" rx="124" ry="90" fill="#b4c4d3" stroke="#27323d" stroke-width="5" />
+		<ellipse cx="0" cy="3" rx="109" ry="77" fill="url(#dishGrad)" stroke="#4c5d6e" stroke-width="3" />
+
+		<!-- Симметричные прожекторы (6 шт.) -->
+		<circle cx="0" cy="-49" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="0" cy="-49" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<circle cx="62" cy="-24" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="62" cy="-24" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<circle cx="62" cy="30" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="62" cy="30" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<circle cx="0" cy="55" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="0" cy="55" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<circle cx="-62" cy="30" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="-62" cy="30" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<circle cx="-62" cy="-24" r="26" fill="url(#spotGlow)" />
+		<ellipse cx="-62" cy="-24" rx="16.5" ry="12" fill="#ffffff" stroke="#7da1bc" stroke-width="2" />
+
+		<!-- Центральный узел и стерильная рукоятка -->
+		<ellipse cx="0" cy="3" rx="29" ry="21" fill="#465666" stroke="#222c36" stroke-width="3.5" />
+		<path d="M -10 6 L -7 38 C -7 45, 7 45, 7 38 L 10 6 Z" fill="#e1ebf3" stroke="#2a3540" stroke-width="3.5" />
+		<ellipse cx="0" cy="38" rx="7.5" ry="5" fill="#9ae0ff" />
+	</g>
+
+	<!-- Тройной заголовок (гарнитура RimWordFont) -->
+	<text x="30" y="106" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#7dd3fc" opacity="0.32">Auto Excise</text>
+	<text x="30" y="148" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#7dd3fc" opacity="0.32">Carcinoma</text>
+
+	<text x="44" y="118" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#bae6fd" opacity="0.38">Auto Excise</text>
+	<text x="44" y="160" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#bae6fd" opacity="0.38">Carcinoma</text>
+
+	<text x="37" y="112" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#f8fafc">Auto Excise</text>
+	<text x="37" y="154" font-family="RimWordFont" font-size="30" font-weight="700" letter-spacing="1" fill="#f8fafc">Carcinoma</text>
+
+	<!-- Подзаголовок мелким шрифтом с запасом до лампы -->
+	<line x1="37" y1="180" x2="278" y2="180" stroke="#475868" stroke-width="2" />
+	<text x="37" y="206" font-family="RimWordFont" font-size="13" fill="#cbd5e1">Auto-schedules surgery</text>
+	<text x="37" y="228" font-family="RimWordFont" font-size="13" fill="#cbd5e1">on carcinoma alert</text>
+
+	<!-- Нижняя строка у рамки про Smart Medicine -->
+	<text x="37" y="330" font-family="RimWordFont" font-size="13" fill="#7dd3fc">+ Smart Medicine best care support</text>
+
+	<!-- Внешняя рамка поверх всех слоёв -->
+	<rect x="8" y="8" width="624" height="344" rx="14" fill="none" stroke="#475868" stroke-width="4" />
+</svg>

@@ -21,20 +21,25 @@
 	</loadAfter>
 	<description>
 		<![CDATA[
-Automatically schedules the "Excise carcinoma" surgery bill as soon as a carcinoma notification appears for colonists, prisoners, slaves, or colony animals.
+Automatically schedules the "Excise carcinoma" surgery bill as soon as a disease notification appears.
 
 Features:
 - Triggers right when the carcinoma alert letter is received.
-- Configurable pawn filters in mod settings (colonists, prisoners, slaves, animals).
-- Optional automatic enabling of the "Best medicine for surgery" checkbox when scheduling the operation.
+- Can be disabled per category ("colonists", "prisoners", "slaves", "animals") in mod settings.
+
+Mod Support:
+- Smart Medicine: automatically enables the "Best medicine for surgery" checkbox when scheduling the operation (enabled by default).
 
 -----------------------------------------
-Автоматически назначает операцию «Вырезать карциному» сразу при появлении уведомления о заболевании у поселенцев, пленников, рабов или животных колонии.
+Автоматически назначает операцию «Вырезать карциному» сразу при появлении уведомления о заболевании.
 
 Возможности:
 - Срабатывает в момент получения письма о развитии карциномы.
-- Настраиваемые фильтры категорий пешек в настройках мода (поселенцы, пленники, рабы, животные).
-- Опциональное автоматическое включение галочки «Для операций лучшее» при назначении операции.
+- Возможно отключение для категории "поселенцы", "пленники", "рабы", "животные" в настройках мода.
+
+Поддержка модов:
+- Smart Medicine: автоматическое включение галочки «Для операций лучшее» при назначении операции (по умолчанию включено).
+
 -----------------------------------------
 Supported Languages / Встроенные языки:
 - [EN] English

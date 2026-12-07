@@ -1,0 +1,21 @@
+<svg xmlns="http://w3.org" viewBox="0 0 128 128" width="128" height="128">
+	<!-- Читаемая иконка операционной лампы для размера 32x32 в списке настроек модов (прозрачный фон) -->
+	<g transform="translate(64, 62) rotate(28)">
+		<!-- Внешний корпус плафона в перспективе -->
+		<ellipse cx="0" cy="-9" rx="52" ry="38" fill="#5e7082" stroke="#182028" stroke-width="5" />
+		<ellipse cx="0" cy="0" rx="52" ry="38" fill="#b8c7d6" stroke="#182028" stroke-width="5" />
+
+		<!-- Внутренняя световая тарелка -->
+		<ellipse cx="0" cy="2" rx="41" ry="29" fill="#506273" />
+
+		<!-- 4 крупных контрастных световых сектора (отлично читаются в 32x32) -->
+		<ellipse cx="0" cy="-16" rx="11" ry="7.5" fill="#e0f7ff" stroke="#ffffff" stroke-width="2" />
+		<ellipse cx="25" cy="2" rx="11" ry="7.5" fill="#e0f7ff" stroke="#ffffff" stroke-width="2" />
+		<ellipse cx="0" cy="20" rx="11" ry="7.5" fill="#e0f7ff" stroke="#ffffff" stroke-width="2" />
+		<ellipse cx="-25" cy="2" rx="11" ry="7.5" fill="#e0f7ff" stroke="#ffffff" stroke-width="2" />
+
+		<!-- Центральный узел и контрастная стерильная ручка -->
+		<ellipse cx="0" cy="2" rx="13" ry="9" fill="#2c3742" />
+		<path d="M -5.5 3 L -4 23 C -4 27, 4 27, 4 23 L 5.5 3 Z" fill="#f8fafc" stroke="#182028" stroke-width="3.5" stroke-linejoin="round" />
+	</g>
+</svg>
