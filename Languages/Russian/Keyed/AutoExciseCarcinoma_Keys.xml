@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- Настройки мода -->
+	<AEC_SettingsCategory>Auto Excise Carcinoma</AEC_SettingsCategory>
+
+	<AEC_Setting_IncludeColonists>Поселенцы</AEC_Setting_IncludeColonists>
+	<AEC_Setting_IncludeColonists_Desc>Автоматически назначать удаление карциномы для поселенцев (кроме рабов).</AEC_Setting_IncludeColonists_Desc>
+
+	<AEC_Setting_IncludePrisoners>Пленники</AEC_Setting_IncludePrisoners>
+	<AEC_Setting_IncludePrisoners_Desc>Автоматически назначать удаление карциномы для пленников колонии.</AEC_Setting_IncludePrisoners_Desc>
+
+	<AEC_Setting_IncludeSlaves>Рабы</AEC_Setting_IncludeSlaves>
+	<AEC_Setting_IncludeSlaves_Desc>Автоматически назначать удаление карциномы для рабов колонии.</AEC_Setting_IncludeSlaves_Desc>
+
+	<AEC_Setting_IncludeAnimals>Животные колонии</AEC_Setting_IncludeAnimals>
+	<AEC_Setting_IncludeAnimals_Desc>Автоматически назначать удаление карциномы для приручённых животных колонии.</AEC_Setting_IncludeAnimals_Desc>
+
+	<AEC_Setting_UseBestMedicine>Включать «Для операций лучшее» (Smart Medicine)</AEC_Setting_UseBestMedicine>
+	<AEC_Setting_UseBestMedicine_Desc>Автоматически ставить галочку «Для операций лучшее» из мода Smart Medicine при назначении операции по удалению карциномы.</AEC_Setting_UseBestMedicine_Desc>
+</LanguageData>

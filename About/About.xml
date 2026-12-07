@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Auto Excise Carcinoma</name>
+	<author>BSCheshir</author>
+	<packageId>BSCheshir.AutoExciseCarcinoma</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<description>
+		<![CDATA[
+Automatically schedules the "Excise carcinoma" surgery bill as soon as a carcinoma notification appears for colonists, prisoners, slaves, or colony animals.
+
+Features:
+- Triggers right when the carcinoma alert letter is received.
+- Configurable pawn filters in mod settings (colonists, prisoners, slaves, animals).
+- Optional automatic enabling of the "Best medicine for surgery" checkbox when scheduling the operation.
+
+-----------------------------------------
+Автоматически назначает операцию «Вырезать карциному» сразу при появлении уведомления о заболевании у поселенцев, пленников, рабов или животных колонии.
+
+Возможности:
+- Срабатывает в момент получения письма о развитии карциномы.
+- Настраиваемые фильтры категорий пешек в настройках мода (поселенцы, пленники, рабы, животные).
+- Опциональное автоматическое включение галочки «Для операций лучшее» при назначении операции.
+-----------------------------------------
+Supported Languages / Встроенные языки:
+- [EN] English
+- [RU] Russian / Русский
+
+-----------------------------------------
+Source Code / Исходный код:
+https://github.com/bscheshir/RimWorldMods.AutoExciseCarcinoma
+-----------------------------------------
+
+]]>
+	</description>
+</ModMetaData>

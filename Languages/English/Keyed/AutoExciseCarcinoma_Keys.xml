@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- Mod Settings -->
+	<AEC_SettingsCategory>Auto Excise Carcinoma</AEC_SettingsCategory>
+
+	<AEC_Setting_IncludeColonists>Colonists</AEC_Setting_IncludeColonists>
+	<AEC_Setting_IncludeColonists_Desc>Automatically schedule carcinoma excision for colonists (excluding slaves).</AEC_Setting_IncludeColonists_Desc>
+
+	<AEC_Setting_IncludePrisoners>Prisoners</AEC_Setting_IncludePrisoners>
+	<AEC_Setting_IncludePrisoners_Desc>Automatically schedule carcinoma excision for prisoners of the colony.</AEC_Setting_IncludePrisoners_Desc>
+
+	<AEC_Setting_IncludeSlaves>Slaves</AEC_Setting_IncludeSlaves>
+	<AEC_Setting_IncludeSlaves_Desc>Automatically schedule carcinoma excision for slaves of the colony.</AEC_Setting_IncludeSlaves_Desc>
+
+	<AEC_Setting_IncludeAnimals>Colony animals</AEC_Setting_IncludeAnimals>
+	<AEC_Setting_IncludeAnimals_Desc>Automatically schedule carcinoma excision for tamed animals belonging to the colony.</AEC_Setting_IncludeAnimals_Desc>
+
+	<AEC_Setting_UseBestMedicine>Enable "Best medicine for surgery" (Smart Medicine)</AEC_Setting_UseBestMedicine>
+	<AEC_Setting_UseBestMedicine_Desc>Automatically enable the "Best medicine for surgery" option from Smart Medicine when scheduling carcinoma excision.</AEC_Setting_UseBestMedicine_Desc>
+</LanguageData>
